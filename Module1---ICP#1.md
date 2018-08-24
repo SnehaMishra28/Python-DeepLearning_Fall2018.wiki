@@ -12,6 +12,8 @@ Class ID: 20
 Email: rn8mh@mail.umkc.edu   
 [GitHub](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018)  
 
+## Source code can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Mod1_ICP1/Source)
+
 # Objective  
 Understanding Python, the difference between version 2 & 3. Perform some basic operations on the user input values.   
 Python is object-oriented, Structure that supports such concepts as polymorphism, operation overloading, and multiple inheritance. Dynamic typing - Built-in types and tools, Library utilities, Third party utilities (e.g. Numeric, NumPy, SciPy), Automatic memory management. It's portable Python runs virtually every major platform used today. It is easy to use and learn. Python has many applications, few being - Science (Bioinformatics), System Administration, Web Application Development, Testing  scripts.     
@@ -25,25 +27,25 @@ Python is object-oriented, Structure that supports such concepts as polymorphism
   
 
 # Steps:
-## Step 1: Instal Python (Anaconda), Pycharm IDE   
+## Step 1: Instal Python (Anaconda), Pycharm IDE     
 
 
-## Step 2: Review the provided source code   
+## Step 2: Implementing the ICP   
+### Part 1 - Differences between Python version 2 & 3
+
+### Part 2 - Reverse the user name   
+
+### Part 3 - Perform arithmetic operations on user inputs
 
 
-## Step 3: Implementing the ICP   
-### Part1 - 
-
-### Part2 - 
-
-### Part3 - 
+### Part 4 - Count the number of letters and digits in Sentence   
 
 
 # Output:  
 
 
 # References:
-https://stackoverflow.com/questions/24878174/how-to-count-digits-letters-spaces-for-a-string-in-python
-https://www.guru99.com/learning-python-strings-replace-join-split-reverse.html
-https://www.w3resource.com/python-exercises/python-basic-exercise-5.php
-https://stackoverflow.com/questions/931092/reverse-a-string-in-python
+1. https://stackoverflow.com/questions/24878174/how-to-count-digits-letters-spaces-for-a-string-in-python
+1. https://www.guru99.com/learning-python-strings-replace-join-split-reverse.html
+1. https://www.w3resource.com/python-exercises/python-basic-exercise-5.php
+1. https://stackoverflow.com/questions/931092/reverse-a-string-in-python
