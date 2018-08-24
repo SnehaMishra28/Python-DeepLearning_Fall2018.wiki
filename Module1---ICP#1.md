@@ -9,8 +9,8 @@ Email: smccr@mail.umkc.edu
 Technical Partner:  
 Name: Raju Nekadi  
 Class ID: 20  
-Email:   
-[GitHub]()  
+Email: rn8mh@mail.umkc.edu   
+[GitHub](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018)  
 
 # Objective  
   
