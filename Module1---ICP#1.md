@@ -27,12 +27,13 @@ Understanding Python, the difference between version 2 & 3. Perform some basic o
 ## Step 1: Instal Python (Anaconda), Pycharm IDE   
 
 
-## Step 2: 
+## Step 2: Review the provided source code   
 
 
+## Step 3: Implementing the ICP   
 
 
-#### Output:
+# Output:  
 
 
 # References:
