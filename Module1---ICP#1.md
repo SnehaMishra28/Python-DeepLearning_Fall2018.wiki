@@ -32,6 +32,11 @@ Python is object-oriented, Structure that supports such concepts as polymorphism
 
 
 ## Step 3: Implementing the ICP   
+### Part1 - 
+
+### Part2 - 
+
+### Part3 - 
 
 
 # Output:  
