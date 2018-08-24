@@ -13,11 +13,14 @@ Email: rn8mh@mail.umkc.edu
 [GitHub](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018)  
 
 # Objective  
-  
+Understanding Python, the difference between version 2 & 3. Perform some basic operations on the user input values.  
 
 
 # Features   
- 
+1. List differences between Python 2 and Python 3 version   
+1. Write a python program to take the user first name and last name and print it in reversed form   
+1. Write a python program to take two numbers from user and perform arithmetic operations on them   
+1. Write a program that accepts a sentence and prints the number of letters and digits in Sentence
   
 
 # Steps:
