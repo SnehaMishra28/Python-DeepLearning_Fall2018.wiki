@@ -24,7 +24,9 @@ Understanding Python, the difference between version 2 & 3. Perform some basic o
   
 
 # Steps:
-## Step 1: 
+## Step 1: Instal Python (Anaconda), Pycharm IDE   
+
+
 ## Step 2: 
 
 
