@@ -42,6 +42,11 @@ Python is object-oriented, Structure that supports such concepts as polymorphism
 
 
 # Output:  
+### Part 2 - ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Source/part-1/ICP1(2_1).py)
+
+### Part 3 - ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Source/part-1/ICP1(2_2).py)
+
+### Part 4 - ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Source/part-1/ICP1(3).py)
 
 
 # References:
