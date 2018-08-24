@@ -13,7 +13,8 @@ Email: rn8mh@mail.umkc.edu
 [GitHub](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018)  
 
 # Objective  
-Understanding Python, the difference between version 2 & 3. Perform some basic operations on the user input values.  
+Understanding Python, the difference between version 2 & 3. Perform some basic operations on the user input values.   
+Python is object-oriented, Structure that supports such concepts as polymorphism, operation overloading, and multiple inheritance. Dynamic typing - Built-in types and tools, Library utilities, Third party utilities (e.g. Numeric, NumPy, SciPy), Automatic memory management. It's portable Python runs virtually every major platform used today. It is easy to use and learn. Python has many applications, few being - Science (Bioinformatics), System Administration, Web Application Development, Testing  scripts.     
 
 
 # Features   
