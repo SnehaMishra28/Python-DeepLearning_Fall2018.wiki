@@ -6,11 +6,13 @@ This is the landing page of the Python and Deep Learning for the Fall 2018 Cours
 This course has some In class (peer) programming as well as lab assignments. Click on these (****---------->****)   
 links to access to those in class projects as well as lab assignments.
 
+Team: 14  
+Professor: Yugyung Lee  
+
 
 Name: Sneha Mishra  
 Class ID: 19  
-Email: smccr@mail.umkc.edu  
-Professor: Yugyung Lee  
+Email: smccr@mail.umkc.edu   
 [MyGitHub](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/wiki) 
 
 Technical Partner:  
