@@ -1,6 +1,3 @@
-Welcome to the  wiki Page!
-This is the landing page for the course
-
 Welcome!!  
 This is the landing page of the Python and Deep Learning for the Fall 2018 Course!
 This course has some In class (peer) programming as well as lab assignments. Click on these (****---------->****)   
