@@ -12,48 +12,33 @@ Class ID: 20
 Email: rn8mh@mail.umkc.edu   
 [GitHub](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018)  
 
-## Source code can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Mod1_ICP1/Source)
+
+The source code for this lab work can be found [here]()  
+
 
 # Objective  
-Understanding Python, the difference between version 2 & 3. Perform some basic operations on the user input values.   
-Python is object-oriented, Structure that supports such concepts as polymorphism, operation overloading, and multiple inheritance. Dynamic typing - Built-in types and tools, Library utilities, Third party utilities (e.g. Numeric, NumPy, SciPy), Automatic memory management. It's portable Python runs virtually every major platform used today. It is easy to use and learn. Python has many applications, few being - Science (Bioinformatics), System Administration, Web Application Development, Testing  scripts.     
+    
 
 
 # Features   
-1. List differences between Python 2 and Python 3 version   
-1. Write a python program to take the user first name and last name and print it in reversed form   
-1. Write a python program to take two numbers from user and perform arithmetic operations on them   
-1. Write a program that accepts a sentence and prints the number of letters and digits in Sentence
+
   
 
-# Steps:
-## Step 1: Instal Python (Anaconda), Pycharm IDE     
+# Steps:   
+## Part 1: 
+
+## Part 2: 
 
 
-## Step 2: Implementing the ICP   
-### Part 1 - Differences between Python version 2 & 3
 
-### Part 2 - Reverse the user name   
-
-### Part 3 - Perform arithmetic operations on user inputs
+## Part 3:    
 
 
-### Part 4 - Count the number of letters and digits in Sentence   
+
+# Output:   
+    
+
+# References:  
 
 
-# Output:  
-### Part 2 -   
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Source/part-1/ICP1(2_1).py)
-
-### Part 3 -   
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Source/part-1/ICP1(2_2).py)
-
-### Part 4 -   
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Source/part-1/ICP1(3).py)
-
-
-# References:
-1. https://stackoverflow.com/questions/24878174/how-to-count-digits-letters-spaces-for-a-string-in-python
-1. https://www.guru99.com/learning-python-strings-replace-join-split-reverse.html
-1. https://www.w3resource.com/python-exercises/python-basic-exercise-5.php
-1. https://stackoverflow.com/questions/931092/reverse-a-string-in-python
+## Data-sets provided:
