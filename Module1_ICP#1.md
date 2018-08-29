@@ -32,6 +32,18 @@ Python is object-oriented, Structure that supports such concepts as polymorphism
 
 ## Step 2: Implementing the ICP   
 ### Part 1 - Differences between Python version 2 & 3
+#### Why Companies are moving from Python version 2 to 3 because:
+* Python is not traditionally a typed language, but Python v3.5 supports typing, which removes development conflicts when working new pieces of code.
+* Each newer version of Python continues to get faster runtime. Meanwhile, nobody’s currently working to make Python 2.7 work faster.
+* Community support is better with Python 3.  
+The few differences based on specific features are mentioned below:    
+Division operator
+Print function
+Unicode
+xrange
+Error Handling
+Raising exceptions
+speed differences
 
 
 ### Part 2 - Reverse the user entered name   
