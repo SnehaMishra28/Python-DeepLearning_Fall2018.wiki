@@ -53,6 +53,7 @@ Python is object-oriented, Structure that supports such concepts as polymorphism
 1. Raising exceptions:   
 
 1. speed differences:   
+Its pointed out that the speed difference between Python 3’s range() and Python2’s xrange(). Since they are implemented the same way one would expect the same speed. However the difference here just comes from the fact that Python 3 generally tends to run slower than Python 2.  
 
 
 
