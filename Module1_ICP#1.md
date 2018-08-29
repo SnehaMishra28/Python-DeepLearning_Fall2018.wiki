@@ -38,14 +38,22 @@ Python is object-oriented, Structure that supports such concepts as polymorphism
 * Community support is better with Python 3.    
 
 
-#### The few differences based on specific features are mentioned below:    
+#### The few differences based on specific features are mentioned below:     
+
 1. Division operator:   
+
 1. Print function:   
+
 1. Unicode:   
+
 1. xrange:   
+
 1. Error Handling:   
+
 1. Raising exceptions:   
+
 1. speed differences:   
+
 
 
 ### Part 2 - Reverse the user entered name   
