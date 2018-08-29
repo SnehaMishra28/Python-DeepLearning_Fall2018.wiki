@@ -12,7 +12,7 @@ Class ID: 20
 Email: rn8mh@mail.umkc.edu   
 [GitHub](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018)  
 
-## Source code can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Mod1_ICP1/Source)
+### Source code can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Mod1_ICP1/Source)
 
 # Objective  
 Understanding Python, the difference between version 2 & 3. Perform some basic operations on the user input values.   
@@ -46,13 +46,13 @@ Python is object-oriented, Structure that supports such concepts as polymorphism
 
 # Output:  
 ### Part 2 -   
-
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/o1.png)
 
 ### Part 3 -   
-
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/o2.png)
 
 ### Part 4 -   
-
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/o3.png)
 
 
 # References:
