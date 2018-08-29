@@ -34,8 +34,11 @@ Python is object-oriented, Structure that supports such concepts as polymorphism
 ### Part 1 - Differences between Python version 2 & 3
 
 ### Part 2 - Reverse the user entered name   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/1.png)
+
 
 ### Part 3 - Perform arithmetic operations on user entered numbers
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/2.png)
 
 
 ### Part 4 - Count the number of letters, digits, spaces and special characters in Sentence   
