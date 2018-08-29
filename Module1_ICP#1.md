@@ -39,18 +39,33 @@ Python is object-oriented, Structure that supports such concepts as polymorphism
 
 
 #### The few differences based on specific features are mentioned below:     
-
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/PythonDiff1.JPG)
 1. Division operator:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/divisionOperator.JPG)
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/divisionOperator2.JPG)
 
 1. Print function:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/printFunction.JPG)
 
 1. Unicode:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/unicode.JPG)
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/unicode2.JPG)
 
 1. xrange:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/xrange.JPG)
 
 1. Error Handling:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/errorHandling.JPG)
+
 
 1. Raising exceptions:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/raisingException1.JPG)
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/raisingException2.JPG)
+
+
+Handling exception:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/handlingException.JPG)
+
 
 1. speed differences:   
 Its pointed out that the speed difference between Python 3’s range() and Python2’s xrange(). Since they are implemented the same way one would expect the same speed. However the difference here just comes from the fact that Python 3 generally tends to run slower than Python 2.  
