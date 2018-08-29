@@ -86,3 +86,6 @@ Output for counting the number of letters, digits, spaces and special characters
 1. https://www.guru99.com/learning-python-strings-replace-join-split-reverse.html
 1. https://www.w3resource.com/python-exercises/python-basic-exercise-5.php
 1. https://stackoverflow.com/questions/931092/reverse-a-string-in-python
+https://www.geeksforgeeks.org/important-differences-between-python-2-x-and-python-3-x-with-examples/
+https://learntocodewith.me/programming/python/python-2-vs-python-3/
+https://sebastianraschka.com/Articles/2014_python_2_3_key_diff.html#the-print-function
