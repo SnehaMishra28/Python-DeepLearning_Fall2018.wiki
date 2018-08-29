@@ -33,6 +33,7 @@ Python is object-oriented, Structure that supports such concepts as polymorphism
 ## Step 2: Implementing the ICP   
 ### Part 1 - Differences between Python version 2 & 3
 
+
 ### Part 2 - Reverse the user entered name   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/1.png)
 
@@ -46,12 +47,15 @@ Python is object-oriented, Structure that supports such concepts as polymorphism
 
 # Output:  
 ### Part 2 -   
+Output for reversing the user entered name
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/o1.png)
 
 ### Part 3 -   
+Output for performing arithmetic operations on user entered numbers
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/o2.png)
 
 ### Part 4 -   
+Output for counting the number of letters, digits, spaces and special characters in Sentence
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP1/Documents/o3.png)
 
 
