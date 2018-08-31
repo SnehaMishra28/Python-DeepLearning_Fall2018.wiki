@@ -39,6 +39,6 @@ The source code for this lab work can be found [here]()
     
 
 # References:  
-
-
-## Data-sets provided:
+https://stackoverflow.com/questions/41504428/find-the-number-of-characters-in-a-file-using-python
+https://www.codevscolor.com/python-program-count-number-of-words-file/
+https://stackoverflow.com/questions/9138112/looping-over-a-list-in-python
