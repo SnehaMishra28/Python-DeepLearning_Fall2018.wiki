@@ -42,3 +42,4 @@ The source code for this lab work can be found [here]()
 https://stackoverflow.com/questions/41504428/find-the-number-of-characters-in-a-file-using-python
 https://www.codevscolor.com/python-program-count-number-of-words-file/
 https://stackoverflow.com/questions/9138112/looping-over-a-list-in-python
+https://stackoverflow.com/questions/2507808/how-to-check-whether-a-file-is-empty-or-not
