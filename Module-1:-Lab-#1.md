@@ -35,14 +35,14 @@ The output of File1 will be:“time, going learn write programs recognize object
 1. Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application". Find the list of students who are attending “python” classes but not “Web Application”.    
 1. Write a python program to create a Hospital admission System (e.g. classes Patient, Doctor, Medical Admission Clerk, Book, Nurse,etc.)    
 Prerequisites:   
-* Your code should have at least five classes   
-* Your code should have _init_ constructor in all the classes     
-* Your code should show inheritance at least once    
-* Your code should have one super call     
-* Use of self is required     
-* Use at least one private data member in your code     
-* Use multiple Inheritance at least once     
-* Create instances of all classes and show the relationship between them      
+a. Your code should have at least five classes   
+b. Your code should have _init_ constructor in all the classes     
+c. Your code should show inheritance at least once    
+d. Your code should have one super call     
+e. Use of self is required     
+f. Use at least one private data member in your code     
+g. Use multiple Inheritance at least once     
+h. Create instances of all classes and show the relationship between them      
 Comment your code appropriately to point out where all these things are present     
 1. Program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library. You should save all the information of the table in a file.   
 Sample input:https://www.fantasypros.com/nfl/reports/leaders/qb.php?year=2015     
