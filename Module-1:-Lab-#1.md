@@ -1,0 +1,69 @@
+Team: 14  
+Professor: Yugyung Lee  
+
+Name: Sneha Mishra  
+Class ID: 19  
+Email: smccr@mail.umkc.edu   
+[MyGitHub](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/wiki/Module1---ICP%231) 
+
+Technical Partner:  
+Name: Raju Nekadi  
+Class ID: 20  
+Email: rn8mh@mail.umkc.edu   
+[GitHub](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018)  
+
+
+YouTube Link explaining the Lab work can be found [here]()  
+The report for the Lab work is  [here]()  
+The source code for this lab work can be found [here]()  
+The available datasets formats can be found [here]()
+
+
+# Objective  
+To get familiar with python language and the basic topics.    
+
+
+# Features   
+1. Search in a string and find the first non-repeated characters in that string.   
+Example- Input:Deep data structure. Output: p   
+(hint: if there is space in the string you need to consider the whole as one string. In the above example Deepdatastructure).    
+1. Suppose you have two files:   
+File1:“This time, we are going to learn how to write programs that recognize objects in images using deep learning. In other words, we are going to explain the black magic that allows Google Photos to search your photos based on what is in the picture”   
+File2:“this we to are in the that your on based what is how other”   
+Program a code such that you remove everything in the File1 which is inside File2.    
+The output of File1 will be:“time, going learn write programs recognize objects images using deep learning. words, going explain black magic allows Google Photos search photos picture".    
+1. Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application". Find the list of students who are attending “python” classes but not “Web Application”.    
+1. Write a python program to create a Hospital admission System (e.g. classes Patient, Doctor, Medical Admission Clerk, Book, Nurse,etc.)    
+Prerequisites:   
+a. Your code should have at least five classes   
+b. Your code should have _init_ constructor in all the classes     
+c. Your code should show inheritance at least once    
+d. Your code should have one super call     
+e. Use of self is required     
+f. Use at least one private data member in your code     
+g. Use multiple Inheritance at least once     
+h. Create instances of all classes and show the relationship between them      
+Comment your code appropriately to point out where all these things are present     
+1. Program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library. You should save all the information of the table in a file.   
+Sample input:https://www.fantasypros.com/nfl/reports/leaders/qb.php?year=2015     
+Sample output:Save the table in this link into a file
+  
+
+# Steps:  
+## Part 1:  
+
+## Part 2:  
+
+## Part 3:   
+
+## Part 4:  
+
+## Part 5:  
+
+## Part 6:  
+
+
+# References:  
+
+
+## Data-sets provided:
