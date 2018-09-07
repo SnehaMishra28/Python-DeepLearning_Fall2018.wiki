@@ -17,10 +17,22 @@ The source code for this lab work can be found [here](https://github.com/SnehaMi
 
 
 # Objective  
-    
+In this lesson all kinds of controls in python will be reviewed.    
+a.Conditional statements: if else statements     
+b.Working with Tuples, Lists, Functions    
+c.Various kinds of Loops: definite and indefinite loops, using files in loops, Nested Loops    
 
 
 # Features   
+Write a python program to take list of numbers as input and to return a tuple of first and last numbers in the list.   
+Input:[1,2,3,4,5]   
+Output:(1,5)    
+Write a python program to count number of words and characters in a file and the print the output.    
+Input:Python Course
+      Deep learning class    
+Output: Python Course 2,12
+        Deep Learning class 3,17
+
 
   
 
