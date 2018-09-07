@@ -46,20 +46,31 @@ Deep Learning class 3,17
 # Steps:   
 ## Part 1:    
 ### Program to take list of numbers as input and to return a tuple of first and last numbers in the list.   
+The code part for the above mentioned program can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Source/ProgrammingForBigDataCA2CarRental-master/ICP2_1.py)
+Code snippet  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/C1.png)
+Output is:  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/o1.png)
 
 
 ## Part 2:    
 ### Program to count number of words and characters in a file and the print the output    
-
+The code part for the above mentioned program can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Source/ProgrammingForBigDataCA2CarRental-master/ICP2_2.py)
+Code snippet  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/C2.png)
+Output is:  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/o2.png)
 
 
 ## Part 3:   
 ### Program to print first letter of name using star symbols     
-
-
+The code part for the above mentioned program can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Source/ProgrammingForBigDataCA2CarRental-master/ICP2_3.py)
+Code snippet  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/C3.1.png)
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/C3.2.png)
 
 # Output:   
-    
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/o3.png)    
 
 # References:  
 https://stackoverflow.com/questions/41504428/find-the-number-of-characters-in-a-file-using-python
