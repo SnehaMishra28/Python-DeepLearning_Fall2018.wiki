@@ -49,3 +49,5 @@ c. Some simple functions and features of extracting data from web pages like Wik
 1. https://umkc.app.box.com/s/azf67d5bmxfmdtmj90u0m3oqr24f9wty 
 1. https://en.wikipedia.org/wiki/Deep_learning 
 1. https://www.tutorialspoint.com/python/dictionary_get.htm
+1. https://www.python-course.eu/dictionaries.php
+1. http://anh.cs.luc.edu/handsonPythonTutorial/ifstatements.html
