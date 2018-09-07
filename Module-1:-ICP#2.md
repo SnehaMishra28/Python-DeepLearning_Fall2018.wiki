@@ -30,8 +30,12 @@ Output:(1,5)
 
 
 1. Write a python program to count number of words and characters in a file and the print the output.    
-Input:Python Course; Deep learning class    
-Output: Python Course 2,12; Deep Learning class 3,17     
+Input:   
+Python Course   
+Deep learning class    
+Output:   
+Python Course 2,12   
+Deep Learning class 3,17     
 
 
 1. Write a python program to print first letter of name using star symbols.
