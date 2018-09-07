@@ -60,7 +60,10 @@ Output is:
 The code part for the above mentioned program can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Source/ProgrammingForBigDataCA2CarRental-master/ICP2_2.py)  
 
 Code snippet  
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/C2.png)
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/C2.png)  
+Input file to the code is:   
+The file can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Source/ProgrammingForBigDataCA2CarRental-master/input.txt)
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/InputFile.png)
 Output is:  
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/o2.png)
 
