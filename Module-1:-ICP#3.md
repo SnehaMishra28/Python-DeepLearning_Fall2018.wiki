@@ -16,7 +16,11 @@ Email: rn8mh@mail.umkc.edu
 The source code for this lab work can be found [here]()  
 
 
-# Objective  
+# Objective     
+In this lesson, we learnt about sets and dictionaries in Python. We also exercise some useful application of them.    
+a. Sets: Usage, Features, Operations on sets like Union, Intersection and Difference     
+b. Dictionaries: Usage, Features, Operations on dictionaries as remove, update, insert, using dictionaries in loops   
+c. Some simple functions and features of extracting data from web pages like Wikipedia
     
 
 
