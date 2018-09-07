@@ -77,7 +77,7 @@ Output:
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP2/Documents/o3.png)    
 
 # References:  
-https://stackoverflow.com/questions/41504428/find-the-number-of-characters-in-a-file-using-python
-https://www.codevscolor.com/python-program-count-number-of-words-file/
-https://stackoverflow.com/questions/9138112/looping-over-a-list-in-python
-https://stackoverflow.com/questions/2507808/how-to-check-whether-a-file-is-empty-or-not
+* https://stackoverflow.com/questions/41504428/find-the-number-of-characters-in-a-file-using-python
+* https://www.codevscolor.com/python-program-count-number-of-words-file/
+* https://stackoverflow.com/questions/9138112/looping-over-a-list-in-python
+* https://stackoverflow.com/questions/2507808/how-to-check-whether-a-file-is-empty-or-not
