@@ -33,7 +33,7 @@ c.Various kinds of Loops: definite and indefinite loops, using files in loops, N
 **Input:**   
 Python Course   
 Deep learning class    
-**Output: **  
+**Output:**  
 Python Course 2,12   
 Deep Learning class 3,17     
 
