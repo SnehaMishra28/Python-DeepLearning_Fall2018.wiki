@@ -45,9 +45,7 @@ c. Some simple functions and features of extracting data from web pages like Wik
     
 
 # References:  
-https://medium.com/@adds68/parsing-tsv-file-with-csv-in-python-662d6347b0cd  
-https://umkc.app.box.com/s/azf67d5bmxfmdtmj90u0m3oqr24f9wty 
-https://en.wikipedia.org/wiki/Deep_learning 
-
-
-## Data-sets provided:
+1. https://medium.com/@adds68/parsing-tsv-file-with-csv-in-python-662d6347b0cd  
+1. https://umkc.app.box.com/s/azf67d5bmxfmdtmj90u0m3oqr24f9wty 
+1. https://en.wikipedia.org/wiki/Deep_learning 
+1. https://www.tutorialspoint.com/python/dictionary_get.htm
