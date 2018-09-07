@@ -44,14 +44,17 @@ Deep Learning class 3,17
   
 
 # Steps:   
-## Part 1: Program to take list of numbers as input and to return a tuple of first and last numbers in the list.   
+## Part 1:    
+### Program to take list of numbers as input and to return a tuple of first and last numbers in the list.   
 
 
-## Part 2: Program to count number of words and characters in a file and the print the output    
+## Part 2:    
+### Program to count number of words and characters in a file and the print the output    
 
 
 
-## Part 3: Program to print first letter of name using star symbols     
+## Part 3:   
+### Program to print first letter of name using star symbols     
 
 
 
