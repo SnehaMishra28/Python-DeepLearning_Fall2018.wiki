@@ -27,7 +27,7 @@ c. Some simple functions and features of extracting data from web pages like Wik
 # Features   
 * Explore Sets, Dictionaries and Web scraping in Python.    
 * Perform the symmetric difference between two sets   
-* Take a continuous sequence of DNA codon like ‘AAAGGGTTTAAA’ as input and split into individual codons   
+* Take a continuous sequence of DNA codon like ‘AAAGGGTTTAAA’ as input and split into individual codons [‘AAA’, ‘GGG’, ‘TTT’, ‘TTT’]   
 * Using the codon table file (tsvfile) print the names of each codon sequence along with their count   
 * Program that parse a Wiki page, and print out the title of the page, find all the links in the page (‘a’ tag)    
   
@@ -45,6 +45,9 @@ c. Some simple functions and features of extracting data from web pages like Wik
     
 
 # References:  
+https://medium.com/@adds68/parsing-tsv-file-with-csv-in-python-662d6347b0cd  
+https://umkc.app.box.com/s/azf67d5bmxfmdtmj90u0m3oqr24f9wty 
+https://en.wikipedia.org/wiki/Deep_learning 
 
 
 ## Data-sets provided:
