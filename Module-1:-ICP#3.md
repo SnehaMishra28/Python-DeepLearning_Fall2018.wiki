@@ -53,7 +53,7 @@ Output for the given Input in Dictionary is:
 
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Documents/o2.3.JPG)
 
-
+### Code:   
 Code snippet for Sets    
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Documents/c1.JPG)
 
