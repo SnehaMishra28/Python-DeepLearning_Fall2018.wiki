@@ -34,15 +34,55 @@ c. Some simple functions and features of extracting data from web pages like Wik
 
 # Steps:   
 ## Part 1: Dictionaries and sets    
+### Code:   
+Code Snippet for Dictionary   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Documents/c2.JPG)
 
+The code for Dictionary can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Source/Python_Lesson3/codonCount.py)
+
+
+
+### Input:  
+Input to the code can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Source/Python_Lesson3/codon.tsv) 
+
+### Output:  
+Output for the given Input in Dictionary is:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Documents/o2.1.JPG)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Documents/o2.2.JPG)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Documents/o2.3.JPG)
+
+
+Code snippet for Sets    
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Documents/c1.JPG)
+
+The code for Sets can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Source/Python_Lesson3/set.py)     
+  
+
+### Output: 
+Output for the given code for Sets is:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Documents/o1.JPG)
 
 
 ## Part 2: Web scraping    
+### Code:   
+Code snippet    
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Documents/c3.1.JPG)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Documents/c3.2.JPG)
+
+The code for Sets can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Source/Python_Lesson3/webScraping.py)     
 
 
+### Input:  
+Input to the code is url -> 'https://en.wikipedia.org/wiki/Deep_learning'   
 
-# Output:   
-    
+
+### Output: 
+Output for the given Input is:      
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_ICP3/Documents/o3.JPG)
+
 
 # References:  
 1. https://medium.com/@adds68/parsing-tsv-file-with-csv-in-python-662d6347b0cd  
