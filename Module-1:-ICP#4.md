@@ -47,6 +47,6 @@ Create random vector of size 15 having only Integers in the range 0-20. Write a 
     
 
 # References:  
-
-
-## Data-sets provided:
+https://docs.scipy.org/doc/numpy/reference/generated/numpy.bincount.html
+https://stackoverflow.com/questions/6252280/find-the-most-frequent-number-in-a-numpy-vector/28736715
+https://stackoverflow.com/questions/1518522/find-the-most-common-element-in-a-list
