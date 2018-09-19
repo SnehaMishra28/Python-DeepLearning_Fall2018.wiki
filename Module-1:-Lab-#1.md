@@ -45,7 +45,6 @@ The Code for the problem can be found [here](https://github.com/SnehaMishra28/Py
 
 Code snippet is attached below:    
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c1.png)
-![a](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c1.png)
 
 The output after running the code is below:   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o1.png)
