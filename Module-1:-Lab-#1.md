@@ -49,6 +49,7 @@ Code snippet is attached below:
 The output after running the code is below:   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o1.png)
 
+
 ## Part 2:  
 ### Problem Statement:   
 Suppose you have two files:   
@@ -69,8 +70,25 @@ The output of File1 will be:“time, going learn write programs recognize object
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part2.py)
 
 Code snippet is attached below:    
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c2.1.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c2.2.png)
+
+Snippet of the Input file to the code:  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/i2.1.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/i2.2.png)
+
 
 The output after running the code is below:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o2.1.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o2.2.png)
+
+When input file was empty, outpu will be:
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/i2.3.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o2.3.png)
 
 
 ## Part 3:  
