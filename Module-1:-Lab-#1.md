@@ -36,7 +36,11 @@ Output: p
 (hint: if there is space in the string you need to consider the whole as one string. In the above example Deepdatastructure).     
 
 ### Solution:   
-The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part1.py)  
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part1.py)   
+1. We ask user to input a string of choice.
+1. We convert the string to lower case (can go for upper case if you want) to make it case in-sensitive.
+1. We form a dictionary of each character in the string with its count of occurances.
+1. Loop through this list to get the first character which does not repeat.
 
 
 ## Part 2:  
