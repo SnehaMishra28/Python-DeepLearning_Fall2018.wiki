@@ -35,7 +35,7 @@ Input: Deep data structure.
 Output: p   
 (hint: if there is space in the string you need to consider the whole as one string. In the above example Deepdatastructure).     
 
-### Part 1 Solution:   
+### Solution:   
 
 
 ## Part 2:  
@@ -47,9 +47,17 @@ Program a code such that you remove everything in the File1 which is inside File
 The output of File1 will be:“time, going learn write programs recognize objects images using deep learning. words, going explain black magic allows Google Photos search photos picture".     
 
 
+### Solution:   
+
+
+
 ## Part 3:  
 ### Problem Statement:   
 1. Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application". Find the list of students who are attending “python” classes but not “Web Application”.     
+
+
+### Solution:   
+
 
 
 ## Part 4:  
@@ -67,11 +75,18 @@ h. Create instances of all classes and show the relationship between them
 Comment your code appropriately to point out where all these things are present     
 
 
+### Solution:   
+
+
+
 ## Part 5:   
 ### Problem Statement:   
 1. Program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library. You should save all the information of the table in a file.   
 Sample input:https://www.fantasypros.com/nfl/reports/leaders/qb.php?year=2015     
 Sample output:Save the table in this link into a file
+
+
+### Solution:   
   
 
 
