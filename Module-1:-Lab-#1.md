@@ -41,7 +41,7 @@ Output: p
 1. Form a dictionary of each character in the string with its count of occurrences.
 1. Loop through this list to get the first character which does not repeat.    
 
-The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part1.py)   
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/mod1_lab1/Part1.py)   
 
 Code snippet is attached below:    
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c1.png)
@@ -67,7 +67,7 @@ The output of File1 will be:“time, going learn write programs recognize object
 1. Check if the word in file 1 is not in the above mentioned list of words, then only write the words in result file.   
 
 
-The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part2.py)
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/mod1_lab1/Part2.py)
 
 Code snippet is attached below:    
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c2.1.png)
@@ -102,7 +102,7 @@ Consider the following scenario. You have a list of students who are attending c
 1. Run the loop for the students in list one, and put the names of only those students who are not in the second list.  
 1. Print the third list.    
 
-The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part3.py)
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/mod1_lab1/Part3.py)
 
 Code snippet is attached below:    
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c3.png)
@@ -132,7 +132,7 @@ Comment your code appropriately to point out where all these things are present
 1. Class Staff inherits from class Hospital, while class Doctor and Nurse inherit from class Staff.    
 1. Create objects of the classes and print them out.  
 
-The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part4.py)
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/mod1_lab1/Part4.py)
 
 
 Code snippet is attached below:    
@@ -159,7 +159,7 @@ Sample output:Save the table in this link into a file
 1. Open another text file as output to save the contents parsed from this web page.  
 1. Extract the data from the given url using the inbuilt functions and write them to the output text file.  
 
-The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part5.py)  
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/mod1_lab1/Part5.py)  
 
 
 Code snippet is attached below:    
