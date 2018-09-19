@@ -28,7 +28,9 @@ To get familiar with python language and the basic topics. Few of the topics cov
 
 # Features   
 1. Search in a string and find the first non-repeated characters in that string.   
-Example- Input:Deep data structure. Output: p   
+Example- 
+Input:Deep data structure.  
+Output: p   
 (hint: if there is space in the string you need to consider the whole as one string. In the above example Deepdatastructure).    
 1. Suppose you have two files:   
 File1:“This time, we are going to learn how to write programs that recognize objects in images using deep learning. In other words, we are going to explain the black magic that allows Google Photos to search your photos based on what is in the picture”   
