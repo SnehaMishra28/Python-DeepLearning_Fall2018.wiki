@@ -64,6 +64,9 @@ Sample output:Save the table in this link into a file
 
 
 # References:  
-
-
-## Data-sets provided:
+* https://stackoverflow.com/questions/15137769/how-to-delete-same-words-from-different-text-file-using-python
+* https://stackabuse.com/how-to-copy-a-file-in-python/
+* https://docs.python.org/2/library/shutil.html
+* https://www.sanfoundry.com/python-program-copy-contents-file-another/
+* https://www.journaldev.com/14408/python-read-file-open-write-delete-copy
+* https://unix.stackexchange.com/questions/145079/remove-all-lines-in-file-a-which-contain-the-strings-in-file-b
