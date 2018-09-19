@@ -19,7 +19,11 @@ The source code for this lab work can be found [here](https://github.com/SnehaMi
 
 
 # Objective  
-To get familiar with python language and the basic topics.    
+To get familiar with python language and the basic topics. Few of the topics covered in this lab are:   
+* Loop structures, Conditional statements, Functions, Tuples   
+* Complex datatypes, Dictionary, Sets, Python Functions,Web Scraping     
+* Classes, Object Oriented Concepts, Inheritance, instances,Scientific packages    
+* Data types, Operators, Conditional Statements   
 
 
 # Features   
