@@ -44,9 +44,10 @@ Output: p
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part1.py)   
 
 Code snippet is attached below:    
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c1.png)
 
 The output after running the code is below:   
-
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o1.png)
 
 ## Part 2:  
 ### Problem Statement:   
