@@ -105,7 +105,13 @@ h. Create instances of all classes and show the relationship between them
 Comment your code appropriately to point out where all these things are present     
 
 
-### Solution:   
+### Solution:    
+1. Create Classes called Hospital, Procedure, Patient, Staff, Nurse and Doctor.   
+1. Define the attributes and getter/setter for each class as required.   
+1. For multiple inheritance, class Patient inherits properties from two classes Hospital and Procedure.   
+1. Class Staff inherits from class Hospital, while class Doctor and Nurse inherit from class Staff.    
+1. Create objects of the classes and print them out.  
+
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part4.py)
 
 
@@ -121,7 +127,12 @@ Sample input:https://www.fantasypros.com/nfl/reports/leaders/qb.php?year=2015
 Sample output:Save the table in this link into a file
 
 
-### Solution:   
+### Solution:    
+1. Get the url and fetch the contents of that web page.   
+1. The html is parsed using the BeautifulSoup libraries.   
+1. Open another text file as output to save the contents parsed from this web page.  
+1. Extract the data from the given url using the inbuilt functions and write them to the output text file.  
+
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part5.py)  
 
 
