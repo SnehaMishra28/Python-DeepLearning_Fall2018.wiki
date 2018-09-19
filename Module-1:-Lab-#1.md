@@ -36,11 +36,12 @@ Output: p
 (hint: if there is space in the string you need to consider the whole as one string. In the above example Deepdatastructure).     
 
 ### Solution:   
+1. Ask user to input a string of choice.
+1. Convert the string to lower case (can go for upper case if you want) to make it case in-sensitive.
+1. Form a dictionary of each character in the string with its count of occurances.
+1. Loop through this list to get the first character which does not repeat.    
+
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part1.py)   
-1. We ask user to input a string of choice.
-1. We convert the string to lower case (can go for upper case if you want) to make it case in-sensitive.
-1. We form a dictionary of each character in the string with its count of occurances.
-1. Loop through this list to get the first character which does not repeat.   
 
 Code snippet is attached below:    
 
@@ -56,7 +57,14 @@ Program a code such that you remove everything in the File1 which is inside File
 The output of File1 will be:“time, going learn write programs recognize objects images using deep learning. words, going explain black magic allows Google Photos search photos picture".     
 
 
-### Solution:   
+### Solution:    
+1. Open both the input files in read mode (since these files are never updated, just read).   
+1. Check if the opened files are empty or not, if empty then display appropriate user messages.   
+1. When file not empty, Open a result file in write mode to update the File 1 contents.   
+1. Create a list of words from second file, which needs to be discarded from file 1.   
+1. Check if the word in file 1 is not in the above mentioned list of words, then only write the words in result file.   
+
+
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part2.py)
 
 Code snippet is attached below:    
