@@ -29,7 +29,7 @@ To get familiar with python language and the basic topics. Few of the topics cov
 # Features   
 ## Part 1:  
 ### Problem Statement:   
-1. Search in a string and find the first non-repeated characters in that string.   
+Search in a string and find the first non-repeated characters in that string.   
 Example-   
 Input: Deep data structure.  
 Output: p   
@@ -78,6 +78,11 @@ Consider the following scenario. You have a list of students who are attending c
 
 
 ### Solution:   
+1. Create two lists of students for the two courses mentioned in the above problem.    
+1. Create a third list which contains the list of students enrolled in first course but not in the 2nd course.    
+1. Run the loop for the students in list one, and put the names of only those students who are not in the second list.  
+1. Print the third list.    
+
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part3.py)
 
 Code snippet is attached below:    
