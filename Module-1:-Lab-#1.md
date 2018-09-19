@@ -40,7 +40,7 @@ Output: p
 
 ## Part 2:  
 ### Problem Statement:   
-1. Suppose you have two files:   
+Suppose you have two files:   
 File1:“This time, we are going to learn how to write programs that recognize objects in images using deep learning. In other words, we are going to explain the black magic that allows Google Photos to search your photos based on what is in the picture”   
 File2:“this we to are in the that your on based what is how other”   
 Program a code such that you remove everything in the File1 which is inside File2.    
@@ -53,7 +53,7 @@ The output of File1 will be:“time, going learn write programs recognize object
 
 ## Part 3:  
 ### Problem Statement:   
-1. Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application". Find the list of students who are attending “python” classes but not “Web Application”.     
+Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application". Find the list of students who are attending “python” classes but not “Web Application”.     
 
 
 ### Solution:   
@@ -62,7 +62,7 @@ The output of File1 will be:“time, going learn write programs recognize object
 
 ## Part 4:  
 ### Problem Statement:   
-1. Write a python program to create a Hospital admission System (e.g. classes Patient, Doctor, Medical Admission Clerk, Book, Nurse,etc.)    
+Write a python program to create a Hospital admission System (e.g. classes Patient, Doctor, Medical Admission Clerk, Book, Nurse,etc.)    
 Prerequisites:   
 a. Your code should have at least five classes   
 b. Your code should have _init_ constructor in all the classes     
@@ -76,12 +76,12 @@ Comment your code appropriately to point out where all these things are present
 
 
 ### Solution:   
-
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part4.py)
 
 
 ## Part 5:   
 ### Problem Statement:   
-1. Program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library. You should save all the information of the table in a file.   
+Program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library. You should save all the information of the table in a file.   
 Sample input:https://www.fantasypros.com/nfl/reports/leaders/qb.php?year=2015     
 Sample output:Save the table in this link into a file
 
