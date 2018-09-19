@@ -20,10 +20,10 @@ The source code for this lab work can be found [here](https://github.com/SnehaMi
 
 # Objective  
 This Lab work is divided into 5 parts, to get familiar with python and understand the basic topics. Few of the topics covered in this lab are:   
-* Loop structures, Conditional statements, Functions, Tuples   
-* Complex datatypes, Dictionary, Sets, Python Functions,Web Scraping     
-* Classes, Object Oriented Concepts, Inheritance, instances,Scientific packages    
-* Data types, Operators, Conditional Statements   
+* Loop structures, Conditional statements, Functions, Tuples.    
+* Complex datatypes, Dictionary, Sets, Python Functions, Web Scraping.     
+* Classes, Object Oriented Concepts, Inheritance, instances, Scientific packages.    
+* Data types, Operators, Conditional Statements.   
 
 
 # Features   
