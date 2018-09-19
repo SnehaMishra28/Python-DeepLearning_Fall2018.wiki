@@ -40,7 +40,11 @@ The Code for the problem can be found [here](https://github.com/SnehaMishra28/Py
 1. We ask user to input a string of choice.
 1. We convert the string to lower case (can go for upper case if you want) to make it case in-sensitive.
 1. We form a dictionary of each character in the string with its count of occurances.
-1. Loop through this list to get the first character which does not repeat.
+1. Loop through this list to get the first character which does not repeat.   
+
+Code snippet is attached below:    
+
+The output after running the code is below:   
 
 
 ## Part 2:  
@@ -55,6 +59,10 @@ The output of File1 will be:“time, going learn write programs recognize object
 ### Solution:   
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part2.py)
 
+Code snippet is attached below:    
+
+The output after running the code is below:   
+
 
 ## Part 3:  
 ### Problem Statement:   
@@ -63,6 +71,10 @@ Consider the following scenario. You have a list of students who are attending c
 
 ### Solution:   
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part3.py)
+
+Code snippet is attached below:    
+
+The output after running the code is below:   
 
 
 ## Part 4:  
@@ -84,6 +96,11 @@ Comment your code appropriately to point out where all these things are present
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part4.py)
 
 
+Code snippet is attached below:    
+
+The output after running the code is below:   
+
+
 ## Part 5:   
 ### Problem Statement:   
 Program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library. You should save all the information of the table in a file.   
@@ -93,6 +110,12 @@ Sample output:Save the table in this link into a file
 
 ### Solution:   
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part5.py)  
+
+
+Code snippet is attached below:    
+
+The output after running the code is below:   
+
 
 
 # References:  
