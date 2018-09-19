@@ -36,6 +36,7 @@ Output: p
 (hint: if there is space in the string you need to consider the whole as one string. In the above example Deepdatastructure).     
 
 ### Solution:   
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part1.py)  
 
 
 ## Part 2:  
@@ -48,7 +49,7 @@ The output of File1 will be:“time, going learn write programs recognize object
 
 
 ### Solution:   
-
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part2.py)
 
 
 ## Part 3:  
@@ -57,7 +58,7 @@ Consider the following scenario. You have a list of students who are attending c
 
 
 ### Solution:   
-
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part3.py)
 
 
 ## Part 4:  
@@ -87,7 +88,7 @@ Sample output:Save the table in this link into a file
 
 
 ### Solution:   
-  
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part5.py)  
 
 
 # References:  
