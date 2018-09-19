@@ -85,7 +85,7 @@ The output after running the code is below:
 
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o2.2.png)
 
-When input file was empty, outpu will be:
+When input file is empty, output will be:
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/i2.3.png)
 
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o2.3.png)
@@ -105,9 +105,10 @@ Consider the following scenario. You have a list of students who are attending c
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part3.py)
 
 Code snippet is attached below:    
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c3.png)
 
 The output after running the code is below:   
-
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o3.png)
 
 ## Part 4:  
 ### Problem Statement:   
@@ -135,8 +136,14 @@ The Code for the problem can be found [here](https://github.com/SnehaMishra28/Py
 
 
 Code snippet is attached below:    
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c4.1.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c4.2.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c4.3.png)
 
 The output after running the code is below:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o4.png)
 
 
 ## Part 5:   
@@ -156,9 +163,12 @@ The Code for the problem can be found [here](https://github.com/SnehaMishra28/Py
 
 
 Code snippet is attached below:    
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/c5.png)
 
 The output after running the code is below:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o5.1.png)
 
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Document/o5.2.png)
 
 
 # References:  
