@@ -38,7 +38,7 @@ Output: p
 ### Solution:   
 1. Ask user to input a string of choice.
 1. Convert the string to lower case (can go for upper case if you want) to make it case in-sensitive.
-1. Form a dictionary of each character in the string with its count of occurances.
+1. Form a dictionary of each character in the string with its count of occurrences.
 1. Loop through this list to get the first character which does not repeat.    
 
 The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab1/Source/Part1.py)   
