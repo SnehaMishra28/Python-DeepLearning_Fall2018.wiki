@@ -27,9 +27,7 @@ In this lesson we will review regression, clustering and introduce classificatio
 # Features   
 Use Case Description:Use case is for k-nearest neighborsclassifieralso we cover evaluation of clustering and classification methods    
 
-  
-
-# Steps:   
+# Steps:     
 ## Part 1: 
 
 ## Part 2: 
