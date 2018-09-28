@@ -17,10 +17,15 @@ The source code for this lab work can be found [here]()
 
 
 # Objective  
-    
+In this lesson we will review regression, clustering and introduce classification.   
+a. Regression and clustering   
+b. Classification algorithm   
+c. Scikit learn   
+d. Advanced concept related to machine learning algorithm like overfitting, under-fitting, cross validation, bias vs variance, evaluation for clustering methods     
 
 
 # Features   
+Use Case Description:Use case is for k-nearest neighborsclassifieralso we cover evaluation of clustering and classification methods    
 
   
 
