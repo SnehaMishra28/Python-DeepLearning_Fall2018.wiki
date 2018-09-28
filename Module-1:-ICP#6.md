@@ -66,6 +66,7 @@ https://stats.stackexchange.com/questions/46425/what-is-feature-space
 https://www.udemy.com/machinelearning/learn/v4/content
 https://www.analyticsvidhya.com/blog/2017/09/common-machine-learning-algorithms/
 https://medium.com/@sifium/machine-learning-types-of-classification-9497bd4f2e14
+https://blog.sicara.com/naive-bayes-classifier-sklearn-python-example-tips-42d100429e44
 
 
 ## Data-sets provided:
