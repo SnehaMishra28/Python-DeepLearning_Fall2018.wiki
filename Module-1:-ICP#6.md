@@ -28,14 +28,36 @@ In this lesson we will review regression, clustering and introduce classificatio
 Use Case Description:Use case is for k-nearest neighborsclassifieralso we cover evaluation of clustering and classification methods    
 
 # Steps:     
-## Part 1: 
+## Part 1:  
+### Problem:  
+Implementing Naïve Bayes method using scikit-learn library.  
+Use iris dataset available at -  https://umkc.box.com/s/l3di4n6no384oi6k30hmdcbq7y7e2jbl   
+Use cross validation to create training and testing part. Evaluate the model on testing part.  
+
+### Solution:  
+
+
+### Output:  
 
 ## Part 2: 
+### Problem:  
+Implement linear SVM method using scikit library.  
+Use the same dataset above. Which algorithm you got better accuracy? Can you justify why?  
 
+### Solution:  
+
+
+### Output:  
 
 
 ## Part 3:    
+### Problem:  
+Use the SVM with RBF kernel on the same dataset. How the result changed?  
 
+### Solution:  
+
+
+### Output:  
 
 
 # Output:   
