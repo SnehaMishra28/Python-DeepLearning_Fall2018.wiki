@@ -60,8 +60,6 @@ Use the SVM with RBF kernel on the same dataset. How the result changed?
 ### Output:  
 
 
-# Output:   
-    
 
 # References:  
 https://stats.stackexchange.com/questions/46425/what-is-feature-space
