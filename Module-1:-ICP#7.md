@@ -38,7 +38,8 @@ The source code for this lab work can be found [here]()
 # Output:   
     
 
-# References:  
-
-
-## Data-sets provided:
+# References:   
+https://en.wikipedia.org/wiki/Python_(programming_language)
+https://stackoverflow.com/questions/1936466/beautifulsoup-grab-visible-webpage-text
+https://www.researchgate.net/post/how_to_scrape_text_from_webpage_using_beautifulsoup_python
+http://www.intelligent-d2.com/python/web-scraping-saving-file-using-python-beautifulsoup-requests/
