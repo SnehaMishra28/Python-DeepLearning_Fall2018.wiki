@@ -27,17 +27,60 @@ This Lab work is divided into 4 sub-parts, to get familiar with python and Machi
 
 
 # Features   
+The Dataset csv used for this lab work can be found here
 ## Part 1:  
+### Problem Statement:   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q1.png)
 
+### Solution:   
+
+
+### Code Snippet:   
+
+
+### Output:   
+
+
 ## Part 2:  
+### Problem Statement:   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q2.png)
 
+### Solution:   
+
+
+### Code Snippet:   
+
+
+### Output:   
+
+
+
 ## Part 3:   
+### Problem Statement:   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q3.png)
 
+### Solution:   
+
+
+### Code Snippet:   
+
+
+### Output:   
+
+
+
 ## Part 4:  
+### Problem Statement:   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q4.png)
+
+### Solution:   
+
+
+### Code Snippet:   
+
+
+### Output:   
+
 
 
 # References:  
