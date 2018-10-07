@@ -27,20 +27,17 @@ This Lab work is divided into 4 sub-parts, to get familiar with python and Machi
 
 
 # Features   
-
-
-# Steps:  
 ## Part 1:  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q1.png)
 
 ## Part 2:  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q2.png)
 
 ## Part 3:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q3.png)
 
 ## Part 4:  
-
-## Part 5:  
-
-## Part 6:  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q4.png)
 
 
 # References:  
