@@ -20,7 +20,10 @@ The available datasets formats can be found [here]()
 
 
 # Objective  
-    
+This Lab work is divided into 4 sub-parts, to get familiar with python and Machine learning. Few of the topics covered in this lab work are listed below:    
+1. Introduction to Machine Learning, terminology in Machine Learning, Regression, Clustering.   
+1. Classification, Evaluating model.  
+1. Natural Language Processing, Python NLTK package, Stemming, POS, Lemmatization, N-grams, Name Entity Recognition.  
 
 
 # Features   
