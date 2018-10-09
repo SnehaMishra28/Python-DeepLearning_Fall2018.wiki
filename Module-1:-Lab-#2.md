@@ -77,6 +77,13 @@ Code snippet is attached below:
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q4.png)
 
 ### Solution:   
+KNN (K nearest neighbor) is one of the simplest Supervised algorithm, mainly used for Classification. It classifies data points based on how its neighbors are classified. Its stores all cases/ data point and classify cases/data point based on similarity measures.  
+
+
+Characteristics of a KNN Model are:   
+* Fast to create model because it simply stores data
+* Slow to predict because many distance calculations
+* Can require lots of memory if data set is large
 
 The Code for the problem can be found here  
 
