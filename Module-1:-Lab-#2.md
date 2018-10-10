@@ -27,7 +27,12 @@ This Lab work is divided into 4 sub-parts, to get familiar with python and Machi
 
 
 # Features   
-The Dataset csv used for this lab work can be found here
+The four problem statements can be found below. All the Datasets used for this Lab assignment can be found as follows:   
+Cricket Dataset can be found here
+Wine Dataset can be found here
+Breast Cancer Dataset can be found here
+
+
 ## Part 1:  
 ### Problem Statement:   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q1.png)
