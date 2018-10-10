@@ -131,6 +131,7 @@ The aim of this problem is to use KNN algorithm and perform evaluation using the
 ### Solution/ Approach:   
 KNN (K nearest neighbor) is one of the simplest Supervised algorithm, mainly used for Classification. It classifies data points based on how its neighbors are classified. Its stores all cases/ data point and classify cases/data point based on similarity measures.     
 To apply KNN algorithm we used the breast cancer dataset and generate the accuracy for train,test datasets and prediction.We used various sklearn libraries like pandas,matplot, model_selection,metrics,neighbor.    
+
 Characteristics of a KNN Model are:   
 * Fast to create model because it simply stores data
 * Slow to predict because many distance calculations
@@ -159,3 +160,6 @@ As we can see that from below graph as value of K increases the accuracy of mode
 The Choice of K is very critical K =1 means noise will have higher influence on result . Large value of K makes computation expensive and higher misclassification error.   
 
 # References:  
+1. https://stackoverflow.com/questions/1936466/beautifulsoup-grab-visible-webpage-text
+1. https://www.researchgate.net/post/how_to_scrape_text_from_webpage_using_beautifulsoup_python 
+1. http://www.intelligent-d2.com/python/web-scraping-saving-file-using-python-beautifulsoup-requests/
