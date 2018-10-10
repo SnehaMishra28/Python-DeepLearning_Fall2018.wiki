@@ -38,9 +38,10 @@ The four problem statements can be found below. All the Datasets used for this L
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q1.png)
 
 ### Objective:  
-
+This Program uses the Wine Data from UCI Machine Learning Repository. It 13 attributes and 1 Class. The purpose of this program is to take Naive Bayes Classification and create Prediction Model and evaluate same and to plot the Count of Categories on map using seaborn and matplotlib.    
 
 ### Solution/ Approach:   
+
 
 #### Dataset used is     
 
@@ -67,6 +68,7 @@ Code snippet is attached below:
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q2.png)
 
 ### Objective:  
+This Program uses the Wine Data from UCI Machine Learning Repository. The is having 13 attribute and 1 Class. The purpose of this program is to apply SVC with kernel “poly” degree =4 and with “rbf” kernel to see how the result change.  
 
 
 ### Solution/ Approach:   
