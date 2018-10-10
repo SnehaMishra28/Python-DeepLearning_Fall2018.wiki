@@ -50,7 +50,7 @@ The Code for the problem can be found here
 Code snippet is attached below:
 
 
-### Output:   
+### Output/ Workflow:   
 
 
 ### Parameter:   
@@ -78,7 +78,7 @@ The Code for the problem can be found here
 ### Code Snippet:   
 Code snippet is attached below:
 
-### Output:   
+### Output/ Workflow:   
 
 
 ### Parameter:   
@@ -108,7 +108,7 @@ The Code for the problem can be found here
 ### Code Snippet:   
 Code snippet is attached below:
 
-### Output:   
+### Output/ Workflow:   
 
 
 ### Parameter:   
@@ -145,7 +145,7 @@ The Code for the problem can be found here
 ### Code Snippet:   
 Code snippet is attached below:    
 
-### Output:   
+### Output/ Workflow:   
 
 
 ### Parameter:   
