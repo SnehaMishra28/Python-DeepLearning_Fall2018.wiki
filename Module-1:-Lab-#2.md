@@ -37,6 +37,9 @@ The four problem statements can be found below. All the Datasets used for this L
 ### Problem Statement:   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q1.png)
 
+### Objective:  
+
+
 ### Solution/ Approach:   
 
 #### Dataset used is     
@@ -62,6 +65,9 @@ Code snippet is attached below:
 ## Part 2:  
 ### Problem Statement:   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q2.png)
+
+### Objective:  
+
 
 ### Solution/ Approach:   
 
@@ -89,7 +95,11 @@ Code snippet is attached below:
 ### Problem Statement:   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q3.png)
 
+### Objective:  
+The aim of this problem is to take input data file and use NLTK library to apply Lemmatization , bigram on text, find top 5 bigrams and find sentence which used to create top most repeated bigrams.   
+
 ### Solution/ Approach:   
+To apply NLTK library function we used the sample text inputted from user at run time.The we uses various libraries like nltk.stem,Collection,inflect,string, and re to create word token, sentence token,Lemmatization, and bigrams and derive meaningful information from it.   
 
 #### Dataset used is        
 
@@ -102,20 +112,26 @@ Code snippet is attached below:
 
 
 ### Parameter:   
-
+None  
 
 ### Evaluation:   
-
+The NLTK library produced the below results and generates Lemmatization,bigram.  
 
 ### Conclusion:  
-
+Looking at above results we can conclude that NLTK are very efficient in performing NLP functions and works very well with any kind of data.    
+ 
 
 ## Part 4:  
 ### Problem Statement:   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q4.png)
 
+### Objective:  
+The aim of this problem is to use KNN algorithm and perform evaluation using the  different value of K parameter.  
+
 ### Solution/ Approach:   
-KNN (K nearest neighbor) is one of the simplest Supervised algorithm, mainly used for Classification. It classifies data points based on how its neighbors are classified. Its stores all cases/ data point and classify cases/data point based on similarity measures.    
+KNN (K nearest neighbor) is one of the simplest Supervised algorithm, mainly used for Classification. It classifies data points based on how its neighbors are classified. Its stores all cases/ data point and classify cases/data point based on similarity measures.     
+To apply KNN algorithm we used the breast cancer dataset and generate the accuracy for train,test datasets and prediction.We used various sklearn libraries like pandas,matplot, model_selection,metrics,neighbor.  
+
 
 #### Dataset used is     
 
