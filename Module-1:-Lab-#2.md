@@ -130,33 +130,32 @@ The aim of this problem is to use KNN algorithm and perform evaluation using the
 
 ### Solution/ Approach:   
 KNN (K nearest neighbor) is one of the simplest Supervised algorithm, mainly used for Classification. It classifies data points based on how its neighbors are classified. Its stores all cases/ data point and classify cases/data point based on similarity measures.     
-To apply KNN algorithm we used the breast cancer dataset and generate the accuracy for train,test datasets and prediction.We used various sklearn libraries like pandas,matplot, model_selection,metrics,neighbor.  
-
-
-#### Dataset used is     
-
-
+To apply KNN algorithm we used the breast cancer dataset and generate the accuracy for train,test datasets and prediction.We used various sklearn libraries like pandas,matplot, model_selection,metrics,neighbor.    
 Characteristics of a KNN Model are:   
 * Fast to create model because it simply stores data
 * Slow to predict because many distance calculations
 * Can require lots of memory if data set is large
 
-The Code for the problem can be found here  
+#### Dataset used is     
+
+
+The Code for the problem can be found here    
 
 ### Code Snippet:   
-Code snippet is attached below:
+Code snippet is attached below:    
 
 ### Output:   
 
 
-
 ### Parameter:   
-
+K from 1 to 50   
 
 ### Evaluation:   
+For evaluating the KNN for K = 1 to 50 we have used scores and misclassification error and generated the plot using seaborn and matplot.    
+As we can see that from below graph as value of K increases the accuracy of model decrease. The best value of k for breast cancer dataset is 7.   
 
 
 ### Conclusion:  
-
+The Choice of K is very critical K =1 means noise will have higher influence on result . Large value of K makes computation expensive and higher misclassification error.   
 
 # References:  
