@@ -15,8 +15,8 @@ Email: rn8mh@mail.umkc.edu
 
 YouTube Link explaining the Lab work can be found [here]()  
 The report for the Lab work is  [here]()  
-The source code for this lab work can be found [here]()  
-The available datasets formats can be found [here]()
+The source code for this lab work can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Mod1_Lab2/Source/mod1_lab2)  
+The available datasets formats can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Mod1_Lab2/Source/mod1_lab2)
 
 
 # Objective  
@@ -28,9 +28,9 @@ This Lab work is divided into 4 sub-parts, to get familiar with python and Machi
 
 # Features   
 The four problem statements can be found below. All the Datasets used for this Lab assignment can be found as follows:   
-* Cricket Dataset can be found here
-* Wine Dataset can be found here
-* Breast Cancer Dataset can be found here
+* Cricket Dataset can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Source/mod1_lab2/cricket.txt)
+* Wine Dataset can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Source/mod1_lab2/winedata.csv)
+* Breast Cancer Dataset can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Source/mod1_lab2/bcdata.csv)
 
 
 ## Part 1:  
@@ -38,24 +38,40 @@ The four problem statements can be found below. All the Datasets used for this L
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/q1.png)
 
 ### Objective:  
-This Program uses the Wine Data from UCI Machine Learning Repository. It 13 attributes and 1 Class. The purpose of this program is to take Naive Bayes Classification and create Prediction Model and evaluate same and to plot the Count of Categories on map using seaborn and matplotlib.    
+This Program uses the Wine Data from UCI Machine Learning Repository. It has 13 attributes and 1 Class. The purpose of this program is to take Naive Bayes Classification and create Prediction Model and evaluate same and to plot the Count of Categories on map using seaborn and matplotlib.    
 
-### Solution/ Approach:   
+#### Dataset used is Wine Dataset      
 
+The Code for the Naive Bayes problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Source/mod1_lab2/NaiveBayes-WineData.py)   
 
-#### Dataset used is     
-
-The Code for the problem can be found here  
+The Code for the Seaborn problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Source/mod1_lab2/seaborn-winedata.py)
 
 ### Code Snippet:   
 Code snippet is attached below:
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/c1.1.png)
 
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/c1.2.1.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/c1.2.2.png)
 
 ### Output/ Workflow:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o1.1.1.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o1.1.2.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o1.2.1.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o1.2.2.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o1.2.3.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o1.2.4.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o1.2.5.png)
 
 
 ### Parameter:   
-
+None
 
 ### Evaluation:   
 
@@ -71,20 +87,25 @@ Code snippet is attached below:
 This Program uses the Wine Data from UCI Machine Learning Repository. The is having 13 attribute and 1 Class. The purpose of this program is to apply SVC with kernel “poly” degree =4 and with “rbf” kernel to see how the result change.  
 
 
-### Solution/ Approach:   
-
 #### Dataset used is        
 
 The Code for the problem can be found here  
 
 ### Code Snippet:   
 Code snippet is attached below:
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/c2.1.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/c2.2.png)
 
 ### Output/ Workflow:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o2.1.png)
 
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o2.2.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o2.3.png)
 
 ### Parameter:   
-
+None
 
 ### Evaluation:   
 
