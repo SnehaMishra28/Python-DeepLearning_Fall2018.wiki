@@ -127,6 +127,9 @@ The Code for the problem can be found [here](https://github.com/SnehaMishra28/Py
 
 ### Code Snippet:   
 Code snippet is attached below:
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/c3.1.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/c3.2.png)
 
 ### Output/ Workflow:   
 
