@@ -4,7 +4,7 @@ Professor: Yugyung Lee
 Name: Sneha Mishra  
 Class ID: 19  
 Email: smccr@mail.umkc.edu   
-[MyGitHub](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/wiki/Module1---ICP%231) 
+[MyGitHub](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Mod1_Lab2) 
 
 Technical Partner:  
 Name: Raju Nekadi  
