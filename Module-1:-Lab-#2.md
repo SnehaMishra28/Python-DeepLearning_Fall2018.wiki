@@ -10,7 +10,7 @@ Technical Partner:
 Name: Raju Nekadi  
 Class ID: 20  
 Email: rn8mh@mail.umkc.edu   
-[GitHub](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018)  
+[GitHub](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/tree/master/Lab2)  
 
 
 YouTube Link explaining the Lab work can be found [here](https://youtu.be/XgF4QGfUoQ0)  
