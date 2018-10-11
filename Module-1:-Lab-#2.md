@@ -174,7 +174,20 @@ Code snippet is attached below:
 
 
 ### Output/ Workflow:   
+We import various sklearn libraries and imported the breast cancer data.   
+We generated dependent and independent variable from dataset and also train and test datasets with test size of 20%.   
+Next we fitted this data into KNN algorithm with value of K =10 and made prediction on test data.   
+In order evaluate the KNN for different value of K we have used the cross_val_score to generate scores for the K=1 to 50. Then we calculated the misclassification error to  find the optimum value of K neighbors.   
 
+
+### Evaluation:   
+For evaluating the KNN for K = 1 to 50 we have used scores and misclassification error and generated the plot using seaborn and matplot.
+
+As we can see that from below graph as value of K increases the accuracy of model decrease. The best value of k for breast cancer dataset is 7.
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o4.1.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o4.2.png)
 
 ### Parameter:   
 K from 1 to 50   
