@@ -77,7 +77,7 @@ None
 
 
 ### Conclusion:  
-
+Accuracy of Naive Bayes GaussianNB on train set is less than test set. Thus, the test data prediction is 97.2%.
 
 ## Part 2:  
 ### Problem Statement:   
