@@ -84,9 +84,9 @@ Accuracy of Naive Bayes GaussianNB on train set is less than test set. Thus, the
 This Program uses the Wine Data from UCI Machine Learning Repository. The is having 13 attribute and 1 Class. The purpose of this program is to apply SVC with kernel “poly” degree =4 and with “rbf” kernel to see how the result change.  
 
 
-#### Dataset used is        
+#### Dataset used is Wine Dataset        
 
-The Code for the problem can be found here  
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Source/mod1_lab2/SupportVectorMachine-WineData.py)  
 
 ### Code Snippet:   
 Code snippet is attached below:
@@ -104,11 +104,9 @@ Code snippet is attached below:
 ### Parameter:   
 None
 
-### Evaluation:   
-
 
 ### Conclusion:  
-
+Accuracy of SVM Poly kernel & SVM RBF kernel with C=1 and gamma=0.1 is same for Train data, whereas for test data Poly kernel has better accuracy than rbf kernel.  
 
 
 ## Part 3:   
@@ -132,7 +130,9 @@ Code snippet is attached below:
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/c3.2.png)
 
 ### Output/ Workflow:   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o3.1.png)
 
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o3.2.png)
 
 ### Parameter:   
 None  
@@ -161,13 +161,17 @@ Characteristics of a KNN Model are:
 * Slow to predict because many distance calculations
 * Can require lots of memory if data set is large
 
-#### Dataset used is     
+#### Dataset used is Breast cancer dataset      
 
 
-The Code for the problem can be found here    
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Source/mod1_lab2/KNN.py)    
 
 ### Code Snippet:   
 Code snippet is attached below:    
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/c4.1.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/c4.2.png)
+
 
 ### Output/ Workflow:   
 
