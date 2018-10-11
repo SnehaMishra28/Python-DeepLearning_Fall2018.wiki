@@ -71,10 +71,7 @@ Code snippet is attached below:
 
 
 ### Parameter:   
-None
-
-### Evaluation:   
-
+We generated dependent and independent variable from dataset and also train and test datasets with test size of 20%.   
 
 ### Conclusion:  
 Accuracy of Naive Bayes GaussianNB on train set is less than test set. Thus, the test data prediction is 97.2%.
@@ -124,9 +121,9 @@ The aim of this problem is to take input data file and use NLTK library to apply
 ### Solution/ Approach:   
 To apply NLTK library function we used the sample text inputted from user at run time.The we uses various libraries like nltk.stem,Collection,inflect,string, and re to create word token, sentence token,Lemmatization, and bigrams and derive meaningful information from it.   
 
-#### Dataset used is        
+#### Dataset used is entered by User, in our case we gave 2 input texts - cricket.txt and bcdata.csv        
 
-The Code for the problem can be found here  
+The Code for the problem can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Source/mod1_lab2/NLP-file.py)  
 
 ### Code Snippet:   
 Code snippet is attached below:
@@ -139,6 +136,7 @@ None
 
 ### Evaluation:   
 The NLTK library produced the below results and generates Lemmatization,bigram.  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/o3.1.png)
 
 ### Conclusion:  
 Looking at above results we can conclude that NLTK are very efficient in performing NLP functions and works very well with any kind of data.    
