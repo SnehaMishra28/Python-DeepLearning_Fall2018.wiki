@@ -13,7 +13,7 @@ Email: rn8mh@mail.umkc.edu
 [GitHub](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018)  
 
 
-YouTube Link explaining the Lab work can be found [here]()  
+YouTube Link explaining the Lab work can be found [here](https://youtu.be/XgF4QGfUoQ0)  
 The report for the Lab work is  [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod1_Lab2/Document/mod1Lab2.pdf)  
 The source code for this lab work can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Mod1_Lab2/Source/mod1_lab2)  
 The available datasets formats can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Mod1_Lab2/Source/mod1_lab2)
