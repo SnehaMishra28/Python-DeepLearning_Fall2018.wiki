@@ -4,7 +4,7 @@ Professor: Yugyung Lee
 Name: Sneha Mishra  
 Class ID: 19  
 Email: smccr@mail.umkc.edu   
-[MyGitHub](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/wiki/Module1---ICP%231) 
+[MyGitHub](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Mod2_Lab1) 
 
 Technical Partner:  
 Name: Raju Nekadi  
@@ -15,29 +15,27 @@ Email: rn8mh@mail.umkc.edu
 
 YouTube Link explaining the Lab work can be found [here]()  
 The report for the Lab work is  [here]()  
-The source code for this lab work can be found [here]()  
-The available datasets formats can be found [here]()
+The source code for this lab work can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Mod2_Lab1/Source/DeepLearning_Lesson2)  
 
 
 # Objective  
-    
+Linear  regression  uses  the  general  linear  equationY=b0+b1*X where Y is  a continuous dependent variable(for example predicting the prices of houses). Logistic regression is another generalized linear model procedure using the same  basic  formula,  but  instead  of  the  continuousY,  it  is  regressing  for  the  probability  of  a categorical outcome (for example predicting Email as spam or NOT spam. Also, another example can be using MNIST dataset in which the  labels of  the  dataset  are  10  different  categories.  So,  the  problem  will  be  predicting  the  correct  category  of  the input dataset).    
 
 
 # Features   
-
+* Implement the Linear Regression.  
+* Implement Logistic Regression.  
+* Show the graph in TensorBoard.  
+* Report the accuracy changes, by changing the hyper parameter.  
+* Understanding the difference between Linear Regression and Logistic Regression.  
 
 # Steps:  
 ## Part 1:  
 
+
 ## Part 2:  
 
-## Part 3:   
-
-## Part 4:  
-
-## Part 5:  
-
-## Part 6:  
 
 
 # References:  
+https://stackoverflow.com/questions/12146914/what-is-the-difference-between-linear-regression-and-logistic-regression
