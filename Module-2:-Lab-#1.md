@@ -86,8 +86,15 @@ nb_epoch = 100
 Optimizer='SGD'   
 
 ### Conclusion:
+### part 1 - accuracy = 0.92 and loss = 0.28 (over test dataset)   
 
+### part 2 - accuracy = 0.93 and loss = 0.3 (over test dataset)   
 
+### part 3 - accuracy = 0.92 and loss = 0.3 (over test dataset)   
+
+### part 4 - accuracy = 0.92 and loss = 0.27 (over test dataset)   
+
+Thus it is observed that we get slightly more accuracy when epoch is 100, optimizer is SGD, less batch size and nb class is 10 compared to others.
 
 # References:  
 1. https://stackoverflow.com/questions/12146914/what-is-the-difference-between-linear-regression-and-logistic-regression
