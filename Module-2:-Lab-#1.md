@@ -34,8 +34,13 @@ Linear  regression  uses  the  general  linear  equationY=b0+b1*X where Y is  a 
 
 
 ## Part 2:  
-
+Implement Logistic Regression with any data set of your choice.  
+a. Show the graph in TensorBoard  
+b. Show the Loss in TensorBoard  
+c. use score=model.evaluate(x_text, y_test)and then print(‘test accuracy’, score[1])to print the accuracy  
+c. Change three hyper parameter and report how the accuracy changes
 
 
 # References:  
-https://stackoverflow.com/questions/12146914/what-is-the-difference-between-linear-regression-and-logistic-regression
+1. https://stackoverflow.com/questions/12146914/what-is-the-difference-between-linear-regression-and-logistic-regression
+1. https://towardsdatascience.com/building-a-logistic-regression-in-python-step-by-step-becd4d56c9c8
