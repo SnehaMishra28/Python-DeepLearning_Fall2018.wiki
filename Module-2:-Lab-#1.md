@@ -47,12 +47,53 @@ More details are given in workflow section.
 Dataset can be found [here](https://archive.ics.uci.edu/ml/datasets/abalone)
 
 ### Code:
-The source code can be found [here]()
+The source code can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Source/DeepLearning_Lesson2/mod2_Lab1_1.py)
 
 ### Output/ Workflow:
+A. Loaded the dataset and creating the Panda dataframe.
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/w1.png)
+
+B.Created the Age Column in abalone_data panda dataframe.
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/w2.png)
+
+C. Feature Statistic on given dataset
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/w3.png)
+
+As we can see all the Features are Numeric except Sex. No Missing Data present.
+
+
+D. Creating X,Y train and validation dataframe.
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/w4.png)
+
+E. Normalizing the train and validation dataframe.
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/w5.png)
+
+F. Model Definition 
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/w6.png)
+
+G. Defining the Number Epoch , batch size and defining tensorboard logic for graph.
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/w7.png)
+
+H. Fit the Model and calculating the Train and validation score .
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/w8.png)
+
+I.At the last we have plotted the loss graph
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/w9.png)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/w10.png)
+
+
+### Evaluation:
+In order to evaluate the we run our programme ate get the train loss statistics. As we can see below for RMSprop optimizer, epoch=800 and batch size=128 and learning rate of 0.004 we got the minimum train loss. 
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/eval1.png)
+
+
+Similarly changed the optimizer ,batch size activation function and learning rate and evaluated the train loss as shown below. 
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/al2.png)
 
 
 ### Tensorboard Graph:
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/tensorGraph.png)
 
 ### Loss Graph:
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/o1.png)
