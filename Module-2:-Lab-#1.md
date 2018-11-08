@@ -32,9 +32,9 @@ Linear  regression  uses  the  general  linear  equationY=b0+b1*X where Y is  a 
 # Steps:  
 ## Part 1:  
 ### Problem Statement:  
-Implement the Linear Regression with any data set of your choice except the datasets being discussed in the class
+Implement the Linear Regression with any data set of your choice except the datasets being discussed in the class  
 a. Show the graph in TensorBoard
-b. Plot the loss and then change the below parameter and report your view how the result changes in each case 
+b. Plot the loss and then change the below parameter and report your view how the result changes in each case   
 * a.learning rate
 * b.batch size
 * c.optimizer
