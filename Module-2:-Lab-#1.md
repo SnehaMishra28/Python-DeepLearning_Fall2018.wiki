@@ -31,7 +31,40 @@ Linear  regression  uses  the  general  linear  equationY=b0+b1*X where Y is  a 
 
 # Steps:  
 ## Part 1:  
+### Problem Statement:  
 
+### Objective:
+The objective for the first problem is analyse the Linear Regression Model on any Sample given Dataset.
+
+Show the graph in TensorBoard Plot the loss and then change the below parameter and report your view how the result changes in each case a.learning rate b.batch size c.optimizer d.activation function
+
+### Approach:
+In order to implement the Linear Regression model we have take Abalone Dataset from UCI Data Repository. Using this dataset we can predict the age of abalone from physical measurement. We have used the various Deep Learning libraries and packages like Keras,Tensorboard, optimizer and Activation functions to evaluate the model.
+
+More details are given in workflow section.
+
+### Dataset used 
+Dataset can be found [here](https://archive.ics.uci.edu/ml/datasets/abalone)
+
+### Code:
+The source code can be found [here]()
+
+### Output/ Workflow:
+
+
+### Tensorboard Graph:
+
+### Loss Graph:
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab1/Documents/o1.png)
+
+### Evaluation Sheet Path:
+https://docs.google.com/spreadsheets/d/1vfn5EH3dsXHxFmImskFtaC3yfTK6_Q_qc6txYm_RevE/edit#gid=0
+
+
+### Parameter:
+
+### Conclusion:
+Using the evaluation above we can see that the RMSprop gives the better training loss as compared to Adam optimizer and also Epoch and learning rate playes very significant role in same.
 
 ## Part 2:  
 ### Problem Statement:  
