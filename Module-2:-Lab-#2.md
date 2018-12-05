@@ -20,7 +20,7 @@ The available datasets formats can be found [here](http://www.cs.cornell.edu/peo
 
 
 # Objective  
-To apply CNN, LSTM and RNN models on text and image datasets for Text and Image Classification.    
+To be familiar with TensorFlow Deep Learning and Deep Learning algorithms library.    
 
 
 # Approach:
@@ -30,14 +30,14 @@ The setup the CNN Model using Embedding of Size 256 using the vocabulary we crea
 Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.
 
 
-# Steps:  
+# Problems/ Questions:   
 ## Part 1:   
-Objective:
+### Objective:
 Implementing the Text Classification using the CNN Model on text dataset.
 
 
 
-Workflow:
+### Workflow:
 Fist of all loaded the preprocessed file and extracted the input vectors, labels, vocabulary, and inverse vocabulary using the data_helprs.py file.
 
 
@@ -56,26 +56,26 @@ Fitting the Model on train data and train it . Calculated the accuracy and score
 
 This concludes our workflow.
 
-Dataset:
+### Dataset:
 http://www.cs.cornell.edu/people/pabo/movie-review-data/
 
-Parameters:
+### Parameters:
 None
 
-Evaluation:
+### Evaluation:
 After running the model for the for 20 Epochs, batch size of 80 and dropout of 50% we got the got the score and accuracy of 72% and 75% respectively.
 
 
 
-Conclusion:
+### Conclusion:
 CNN Model is very good for Text Classification.
  
 
 ## Part 2:    
-Objective:
+### Objective:
 Implementing the Text Classification using the LSTM Model on text dataset.
 
-Approaches:
+### Approaches:
 For Text Classification using CNN we have used the Positive and Negative Polarity datasets.First of all we have loaded preprocessed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.
 
 Split the processed data into train and test for our model.
@@ -84,7 +84,7 @@ The setup the LSTM Model using Embedding. Add the LSTM layer of 100 with dropout
 
 Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.
 
-Workflow:
+### Workflow:
 Fist of all loaded the preprocessed file and extracted the input vectors, labels, vocabulary, and inverse vocabulary using the data_helprs.py file.
 
 
@@ -103,53 +103,51 @@ We fitted the model on train data and train it . Calculated the accuracy and sco
 
 This Concludes our workflow.
 
-Dataset:
+### Dataset:
 http://www.cs.cornell.edu/people/pabo/movie-review-data/
 
-Parameters:
+### Parameters:
 None
 
-Evaluation:
-After running the model for the for 20 Epochs, batch size of 80 and dropout of 50% we got the got the score and accuracy of 69% and 50% respectively.
+### Evaluation:
+After running the model for the for 20 Epochs, batch size of 80 and dropout of 50% we got the got the score and accuracy of 69% and 50% respectively. 
 
-
-
-Conclusion:
+### Conclusion:
 LSTM Model gives average performance for Text Classification as compared to CNN. 
 
 
 ## Part 3:    
-Objective:
+### Objective:
 Comparing the LSTM and CNN Model Using above models.
 
-Comparison Results:
+### Comparison Results:
 From the above models we got below Accuracy and Loss plots.
 
-CNN LOSS and ACCURACY
+### CNN LOSS and ACCURACY
 
 
 
 
-LSTM LOSS AND ACCURACY
+### LSTM LOSS AND ACCURACY
 
 
 
 
-Observations:
+### Observations:
 CNN has achieved good validation accuracy with high consistency , LSTM gave average performance but not consistent as CNN.
 LSTM model architecture is not for deployment in production .
 CNN outperformed LSTM in training time.
 Objective:
 To apply CNN Model on Image Dataset.
 
-Approaches:
+### Approaches:
 For CNN model training and testing. I had used the small CFIR-10 dataset. CNN Model take input image for classification and follow it definitions.
 
 We used the keras and Tensorflow as backend . Loaded the inbuilt CIFR-10 and created the CNN model with multiple Conv2D layer, Maxpooling and dropout layer.
 
 Compile the model with loss categorical_crossentropy and optimizer rmsprop. Fitted the model on tain and test data for training. Calculated score and accuracy plotted same on graph.
 
-Workflow:
+### Workflow:
 First of all we have loaded the cifr-10 .The data, split between train and test sets,converts the vectors into binary class matrices.
 
 
@@ -164,20 +162,19 @@ Fitted the model on train and test. Calculated the score, accuracy and plot the 
 
 This Concludes the workflow.
 
-Dataset:
-Used inbuilt dataset from
-
+### Dataset:
+Used inbuilt dataset cifar
 https://www.cs.toronto.edu/~kriz/cifar.html
 
-Parameters:
+### Parameters:
 None
 
-Evaluation:
+### Evaluation:
 With 15 Epoch and batch size 32 we will give accuracy of 71 percent. We can improve the accuracy with more epochs.
 
 
 
-Conclusion:
+### Conclusion:
 We can see from below loss and Accuracy graph CNN performs very well on image datasets.
 
 Accuracy:
@@ -186,9 +183,6 @@ Accuracy:
 
 Loss 
 
-
-
-## Part 4:  
 
 
 # References:  
