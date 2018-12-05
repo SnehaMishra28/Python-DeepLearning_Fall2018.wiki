@@ -20,14 +20,8 @@ The available datasets formats can be found [here](http://www.cs.cornell.edu/peo
 
 
 # Objective  
-To be familiar with TensorFlow Deep Learning and Deep Learning algorithms library.    
+To be familiar with TensorFlow Deep Learning and Deep Learning algorithms library. To apply CNN, LSTM and RNN models on text and image datasets for Text and Image Classification.   
 
-
-# Approach:
-For Text Classification using CNN we have used the Positive and Negative Polarity datasets. First of all we have loaded pre-processed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.    
-Split the processed data into train and test for our model.    
-The setup the CNN Model using Embedding of Size 256 using the vocabulary we created. We have set 3 convolutional layers of filter size 3 4 5 ,3 MaxPool layer, Relu activation function and then compile our model using Adam optimizer. Perform Model fitting on train data and evaluated the model score and accuracy.    
-Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.
 
 
 # Problems/ Questions:   
@@ -36,6 +30,11 @@ Also plotted the Loss and Accuracy on graph. The detailed explanation given belo
 Implementing the Text Classification using the CNN Model on text dataset.
 
 
+### Approach:
+For Text Classification using CNN we have used the Positive and Negative Polarity datasets. First of all we have loaded pre-processed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.    
+Split the processed data into train and test for our model.    
+The setup the CNN Model using Embedding of Size 256 using the vocabulary we created. We have set 3 convolutional layers of filter size 3 4 5 ,3 MaxPool layer, Relu activation function and then compile our model using Adam optimizer. Perform Model fitting on train data and evaluated the model score and accuracy.    
+Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.   
 
 ### Workflow:
 Fist of all loaded the preprocessed file and extracted the input vectors, labels, vocabulary, and inverse vocabulary using the data_helprs.py file.
@@ -75,7 +74,7 @@ CNN Model is very good for Text Classification.
 ### Objective:
 Implementing the Text Classification using the LSTM Model on text dataset.
 
-### Approaches:
+### Approach:
 For Text Classification using CNN we have used the Positive and Negative Polarity datasets.First of all we have loaded preprocessed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.
 
 Split the processed data into train and test for our model.
@@ -140,7 +139,7 @@ CNN outperformed LSTM in training time.
 Objective:
 To apply CNN Model on Image Dataset.
 
-### Approaches:
+### Approach:
 For CNN model training and testing. I had used the small CFIR-10 dataset. CNN Model take input image for classification and follow it definitions.
 
 We used the keras and Tensorflow as backend . Loaded the inbuilt CIFR-10 and created the CNN model with multiple Conv2D layer, Maxpooling and dropout layer.
