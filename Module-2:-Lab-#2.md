@@ -14,7 +14,7 @@ Email: rn8mh@mail.umkc.edu
 
 
 YouTube Link explaining the Lab work can be found [here](https://youtu.be/KUsG7yV8oz0)  
-The report for the Lab work is  [here]()  
+The report for the Lab work is  [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Mod2_Lab2/Document/Python%20and%20Deep%20Learning%20Programming%20Lab%204.pdf)  
 The source code for this lab work can be found [here]()  
 The available datasets formats can be found [here](http://www.cs.cornell.edu/people/pabo/movie-review-data/)
 
