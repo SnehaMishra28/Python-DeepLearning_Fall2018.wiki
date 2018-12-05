@@ -31,9 +31,12 @@ Implementing the Text Classification using the CNN Model on text dataset.
 
 
 ### Approach:
-For Text Classification using CNN we have used the Positive and Negative Polarity datasets. First of all we have loaded pre-processed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.    
+For Text Classification using CNN we have used the Positive and Negative Polarity datasets. First of all we have loaded pre-processed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.     
+
 Split the processed data into train and test for our model.    
+
 The setup the CNN Model using Embedding of Size 256 using the vocabulary we created. We have set 3 convolutional layers of filter size 3 4 5 ,3 MaxPool layer, Relu activation function and then compile our model using Adam optimizer. Perform Model fitting on train data and evaluated the model score and accuracy.    
+
 Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.   
 
 ### Workflow:
