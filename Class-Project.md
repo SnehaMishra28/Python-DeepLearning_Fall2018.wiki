@@ -19,4 +19,18 @@ The source code for this lab work can be found [here]()
 The available datasets formats can be found [here]()
 
 
-# Objective  
+# Objective:     
+
+# Approach:     
+
+# Workflow:     
+
+# Dataset:
+
+# Parameters:     
+
+# Evaluation:     
+
+# Conclusion:     
+
+# References:     
