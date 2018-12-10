@@ -20,18 +20,58 @@ The source code for this lab work can be found [here](https://github.com/SnehaMi
 The available datasets formats can be found [here]()  
 
 
+# Introduction:   
+In todays world most of the top institution around the world mostly depend upon the IT infrastructure availability, web site availability plays very important role.    
+In order to make sure their Web Infrastructure available 24/7 to their customer organization around the world are spending a lot money in various research and solutions.   
+The main proposal of this project address one such solution where we try to predict future traffics for website and helps plan for infrastructure accordingly.  
+
+
 # Objective:     
+The main objective of this project is very simple analytical work of taking the historical data  and predicting the future.      
+The objective of this project is to predict future web traffic for given web pages of their site that are popular and if there are any apparent trends, such as one specific page being viewed mostly by people in a particular country.   
+It mainly focuses on forecasting the traffic on multiple time series values.    
+
+
+# Motivation:    
+Being in professional world we came across a situation for client where they were not ready to support large incoming web request and end up losing the business.   
+That is the main motive for this project to implement solution for one such situation.
+
+
+# Technologies Used: 	
+* This project mainly involves use of Machine learning and Deep learning frameworks, models and tools.  
+* The first phase is to use Regression model from Machine Learning library and get our prediction.  
+* The second phase is to use Deep Learning model bases RNN (Recurrent neural network), LSTM, Keras.  
+* Facebook New Forecasting model prophet - fbprophet  
+* Matplotlib, Seaborn and Cross validation libraries.  
+
+
 
 # Approach:     
+For the analysis and prediction, we divided the project in 2 parts: Model Analysis and Data Analysis
 
 # Workflow:     
 
+
+
 # Dataset:
+This Web Traffic Time Series Forecasting (Forecast future traffic to Wikipedia pages).  The file will look something like screenshot included below:
+
+
 
 # Parameters:     
 
+
+
 # Evaluation:     
+Train MAE:  0.9373 , Train Loss:  0.0025    
+Validation Accuracy: 0.94
+
+
 
 # Conclusion:     
+LSTM is better for time series model and gives best solution, compared to other models in our course.
 
-# References:     
+
+# References:      
+1. https://en.wikipedia.org/wiki/Web_traffic
+1. https://www.analyticsvidhya.com/blog/2016/02/time-series-forecasting-codes-python/
