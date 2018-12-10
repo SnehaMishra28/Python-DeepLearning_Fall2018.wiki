@@ -13,8 +13,7 @@ Email: rn8mh@mail.umkc.edu
 [GitHub](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018)  
 
 
-The presentation for the project work can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/WebTrafficPrediction_PythonDeepLearning.pptx)    
-YouTube Link explaining the Lab work can be found [here]()   
+The presentation for the project work can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/WebTrafficPrediction_PythonDeepLearning.pptx)     
 The report for the Lab work is  [here]()   
 The source code for this lab work can be found [here](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/tree/master/Project/Source/Python_ProjectFall2018)   
 The available datasets formats can be found [here]()  
@@ -22,18 +21,23 @@ The available datasets formats can be found [here]()
 
 # Introduction:   
 In todays world most of the top institution around the world mostly depend upon the IT infrastructure availability, web site availability plays very important role.    
+
 In order to make sure their Web Infrastructure available 24/7 to their customer organization around the world are spending a lot money in various research and solutions.   
+
 The main proposal of this project address one such solution where we try to predict future traffics for website and helps plan for infrastructure accordingly.  
 
 
 # Objective:     
 The main objective of this project is very simple analytical work of taking the historical data  and predicting the future.      
+
 The objective of this project is to predict future web traffic for given web pages of their site that are popular and if there are any apparent trends, such as one specific page being viewed mostly by people in a particular country.   
+
 It mainly focuses on forecasting the traffic on multiple time series values.    
 
 
 # Motivation:    
 Being in professional world we came across a situation for client where they were not ready to support large incoming web request and end up losing the business.   
+
 That is the main motive for this project to implement solution for one such situation.
 
 
@@ -47,7 +51,10 @@ That is the main motive for this project to implement solution for one such situ
 
 
 # Approach:     
-For the analysis and prediction, we divided the project in 2 parts: Model Analysis and Data Analysis
+We divided the project in 2 parts: Model Analysis and Data Analysis, which will help us in the analysis and prediction.   
+* Model Analysis: Create a model (RNN, then LSTM), compile and fit the model, then calculate the loss and accuracy.   
+
+* Data Analysis: Get the different data forms from the available dataset, normalize the date, then analyze and visualize the different categories.   
 
 # Workflow:     
 
