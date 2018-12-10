@@ -74,7 +74,7 @@ Or Mount the model using content drive in Colaboratory
 #### Work on the dataset:
 Filling the Nan Value with Zeros.  
 Our dataset had more than 150k rows, so we consider only 90k rows for our project.  
-Also defining the X and Y for the model.
+Also defining the X and Y for the model.  
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c1.JPG)
 
 Splitting the dataset into the Training set and Test set.   
@@ -91,18 +91,18 @@ Initialising the RNN
 Adding the input layerand the LSTM layer  
 Adding the output layer  
 Compiling the RNN  
-Fitting the LSTM to the Training set  
+Fitting the LSTM to the Training set   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c4.JPG)
 
 
 #### Analyze and Predict on the Model:
-Getting the predicted Web View  
-Visualizing Result  
+Getting the predicted Web View   
+Visualizing Result   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c5.JPG)
 
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c6.JPG)
 
-Evaluating and Plotting the Accuracy and Score   
+Evaluating and Plotting the Accuracy and Score    
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c7.JPG)
 
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c8.JPG)
@@ -113,6 +113,49 @@ Evaluating and Plotting the Accuracy and Score
 
 
 ## Data Analysis:  
+#### Load the data and print the first 5 rows  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d1.JPG)
+
+#### Map the languages of each page and display it  
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d2.JPG
+
+#### Group the pages and print the language, visits and date  
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d3.JPG
+
+#### Get the median  
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d4.JPG
+
+#### Get the mean  
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d5.JPG
+
+#### Get the weekdays of the visited site, to visualize the same  
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d6.JPG
+
+#### View the mean pattern (need to be linear)  
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d7.JPG
+
+#### View the median pattern (need to be linear)  
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d8.JPG
+
+#### View the standard pattern (need to be linear)  
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d9.JPG
+
+#### Assigning the months and days, also view the Web Traffic Months cross Weekdays in heatmaps  
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d10.JPG 
+
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d11.JPG
+
+#### View the Web Traffic Months cross days in heatmaps   
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d12.JPG
+
+#### Print the count of languages visited, then view it  
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d13.JPG
+
+#### View pages visited in different language    
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d14.JPG
+
+https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d15.JPG
+
 
 
 # Dataset:
