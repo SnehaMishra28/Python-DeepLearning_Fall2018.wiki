@@ -54,19 +54,54 @@ That is the main motive for this project to implement solution for one such situ
 We divided the project in 2 parts: Model Analysis and Data Analysis, which will help us in the analysis and prediction.   
 * Model Analysis: Create a model (RNN, then LSTM), compile and fit the model, then calculate the loss and accuracy.   
 
-* Data Analysis: Get the different data forms from the available dataset, normalize the date, then analyze and visualize the different categories.   
+* Data Analysis: Get the different data forms from the available dataset, do the Feature Scale on the data, then analyze and visualize the different categories.   
 
 # Workflow:     
+## Model Analysis: 
+#### Load the model: 
+Load the model in csv format
 
+Or Mount the model using content drive in Colaboratory  
+
+Display the first 5 rows of the dataset
+
+Filling the Nan Value with Zeros.  
+Our dataset had more than 150k rows, so we consider only 90k rows for our project.  
+Also defining the X and Y for the model.
+
+Splitting the dataset into the Training set and Test set.   
+Feature Scaling.   
+And Reshaping the Array.  
+
+Importing the Keras libraries and packages for LSTM   
+Initialising the RNN   
+Adding the input layerand the LSTM layer  
+Adding the output layer  
+Compiling the RNN  
+Fitting the LSTM to the Training set  
+
+Getting the predicted Web View  
+Visualizing Result  
+
+
+Evaluating and Plotting the Accuracy and Score   
+
+
+
+## Data Analysis:  
 
 
 # Dataset:
 This Web Traffic Time Series Forecasting (Forecast future traffic to Wikipedia pages).  The file will look something like screenshot included below:
-
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/dataset1.png)
 
 
 # Parameters:     
-
+* batch_size = 10    
+* epochs = 100    
+* activation = 'relu'    
+* test_size = 0.3   
+* row size = 90000   
 
 
 # Evaluation:     
