@@ -125,40 +125,47 @@ Evaluating and Plotting the Accuracy and Score
 #### Get the median  
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d4.JPG)
 
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d5.JPG)
 
 #### Get the mean  
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d6.JPG)
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d5.JPG)
 
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d7.JPG)
+
 
 #### Get the weekdays of the visited site, to visualize the same  
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d8.JPG)
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d6.JPG)
 
 #### View the mean pattern (need to be linear)  
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d9.JPG)
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d7.JPG)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d8.JPG)
 
 #### View the median pattern (need to be linear)  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d9.JPG)
+
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d10.JPG)
 
 #### View the standard pattern (need to be linear)  
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d11.JPG)
 
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d12.JPG)
+
 #### Assigning the months and days, also view the Web Traffic Months cross Weekdays in heatmaps  
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d12.JPG) 
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d13.JPG) 
 
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d13.JPG)
-
-#### View the Web Traffic Months cross days in heatmaps   
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d14.JPG)
 
-#### Print the count of languages visited, then view it  
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d15.JPG)
+#### View the Web Traffic Months cross days in heatmaps   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d15.JPG) 
 
-#### View pages visited in different language    
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d16.JPG)
 
+#### Print the count of languages visited, then view it  
 ![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d17.JPG)
+
+#### View pages visited in different language    
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d18.JPG)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/d19.JPG)
 
 
 
