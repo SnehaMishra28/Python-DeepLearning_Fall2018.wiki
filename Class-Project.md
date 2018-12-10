@@ -60,25 +60,30 @@ We divided the project in 2 parts: Model Analysis and Data Analysis, which will 
 ## Model Analysis: 
 #### Load the model: 
 Load the model in csv format
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c3.JPG)
-
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c4.JPG)
-
-Or Mount the model using content drive in Colaboratory  
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c1.JPG)
-
-![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c2.JPG)
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/load1.JPG)
 
 Display the first 5 rows of the dataset
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/load2.JPG)
+
+Or Mount the model using content drive in Colaboratory  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/mount1.JPG)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/mount2.JPG)
+
 
 #### Work on the dataset:
 Filling the Nan Value with Zeros.  
 Our dataset had more than 150k rows, so we consider only 90k rows for our project.  
 Also defining the X and Y for the model.
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c1.JPG)
 
 Splitting the dataset into the Training set and Test set.   
 Feature Scaling.   
 And Reshaping the Array.  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c2.JPG)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c3.JPG)
+
 
 #### Create the model:
 Importing the Keras libraries and packages for LSTM   
@@ -87,14 +92,24 @@ Adding the input layerand the LSTM layer
 Adding the output layer  
 Compiling the RNN  
 Fitting the LSTM to the Training set  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c4.JPG)
+
 
 #### Analyze and Predict on the Model:
 Getting the predicted Web View  
 Visualizing Result  
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c5.JPG)
 
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c6.JPG)
 
 Evaluating and Plotting the Accuracy and Score   
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c7.JPG)
 
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c8.JPG)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c9.JPG)
+
+![](https://github.com/SnehaMishra28/Python-DeepLearning_Fall2018/blob/master/Project/Document/c10.JPG)
 
 
 ## Data Analysis:  
